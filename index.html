@@ -6,7 +6,7 @@
 <title>Junchao Huang</title>
 <meta name="author" content="Junchao Huang">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261031a">
+<link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261214">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
@@ -158,6 +158,8 @@ style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-
 <td style="padding:20px;width:100%;vertical-align:top">
 <heading>News</heading>
 <ul>
+<li> <b>[Dec. 2026]</b> Our paper <a href="https://arxiv.org/abs/2612.05524">AnyFlow 2.0</a> is now available on arXiv, with <a href="https://github.com/NVlabs/AnyFlow/tree/main/AnyFlow2.0">code</a> and <a href="https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections">weights</a> released!</li>
+<li> <b>[Nov. 2026]</b> Our paper <a href="https://arxiv.org/abs/2611.34675">RoboEvo²</a> is now available on arXiv, with <a href="https://github.com/kaiknower/RoboEvo2">code</a> and <a href="https://huggingface.co/Liukaikai/RoboEvo2">weights</a> released!</li>
 <li> <b>[Oct. 2026]</b> Our technical report <a href="https://enderfga.cn/SolarRenderer/">SolarRenderer</a> is now available, with <a href="https://github.com/Enderfga/SolarRenderer">code</a> released!</li>
 <li> <b>[Oct. 2026]</b> Our benchmark <a href="https://arxiv.org/abs/2610.20693">Orbia</a> is now available on arXiv, with <a href="https://github.com/worldbench/orbia">code</a> and <a href="https://huggingface.co/datasets/Orbia/Orbia">data</a> released!</li>
 <li> <b>[Oct. 2026]</b> Our <a href="https://solarx-team.github.io/SolarWM-H3-Realtime/">SolarWM-H3 Realtime</a> blog is online, with <a href="https://github.com/Junchao-cs/SolarWM/tree/main/deploy/solar_wm">code</a> for low-latency interactive video generation from an image and prompt and real-time camera control!</li>
@@ -295,7 +297,7 @@ style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-
 </tbody>
 </table>
 
-<table
+<table class="paper-list"
 style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
 <tbody>
 
@@ -394,15 +396,68 @@ style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-
 <tbody>
 <tr>
 <td style="padding:20px;width:100%;vertical-align:top">
-<heading>Collaborations</heading>
+<heading id="collaborations">Collaborations</heading>
 </td>
 </tr>
 </tbody>
 </table>
 
-<table
+<table class="paper-list"
 style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
 <tbody>
+
+<tr>
+<td style="padding:20px;width:30%;vertical-align:top;">
+<div class="one">
+<img src='images/AnyFlow2.jpg' width="190" style="height:160px;object-fit:contain;background:#141414;border-radius:4px;" alt="AnyFlow 2.0 project cover">
+</div>
+</td>
+<td style="padding:20px;width:70%;vertical-align:top">
+<a href="https://nvlabs.github.io/AnyFlow/2.0/" style="display:inline-block;text-wrap:balance;">
+<papertitle>AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression</papertitle>
+</a>
+<br>
+Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao, Yixuan Ye, Dongyue Lu, <strong>Junchao Huang</strong>, Mike Zheng Shou, Song Han, Han Cai
+<br>
+<em>Preprint</em>, 2026
+<br>
+<a href="https://arxiv.org/pdf/2612.05524">pdf</a> /
+<a href="https://nvlabs.github.io/AnyFlow/2.0/">project page</a> /
+<a href="https://github.com/NVlabs/AnyFlow/tree/main/AnyFlow2.0">code</a> /
+<a href="https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections">weights</a> /
+<a href="https://huggingface.co/spaces/Enderfga/AnyFlow2">demo</a>
+<p></p>
+<p>
+AnyFlow 2.0 applies velocity regression and distribution matching to the same intermediate states of the student model to preserve sample diversity in few-step image and video generation.
+</p>
+</td>
+</tr>
+
+<tr>
+<td style="padding:20px;width:30%;vertical-align:top;">
+<div class="one">
+<img src='images/RoboEvo2.webp' width="190" style="height:160px;object-fit:contain;object-position:center;border-radius:4px;" alt="RoboEvo² harness and policy co-evolution overview">
+</div>
+</td>
+<td style="padding:20px;width:70%;vertical-align:top">
+<a href="https://kaiknower.github.io/RoboEvo2/">
+<papertitle>RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution</papertitle>
+</a>
+<br>
+Chenzhi Liu, Jiehong Lin, Wei Huang, Xuzhao Huang, Haoyuan Li, Yang Zhang, <strong>Junchao Huang</strong>, Chenyeyang Cai, Bo Wang, Kazuhiro Kosuge, Zhongrui Wang, Xiaojuan Qi
+<br>
+<em>Preprint</em>, 2026
+<br>
+<a href="https://arxiv.org/pdf/2611.34675">pdf</a> /
+<a href="https://kaiknower.github.io/RoboEvo2/">project page</a> /
+<a href="https://github.com/kaiknower/RoboEvo2">code</a> /
+<a href="https://huggingface.co/Liukaikai/RoboEvo2">weights</a>
+<p></p>
+<p>
+RoboEvo² uses a coding agent to recover from robot policy failures. Each verified correction becomes a reusable skill and a training example for the next policy, without additional human demonstrations.
+</p>
+</td>
+</tr>
 
 <tr>
 <td style="padding:20px;width:30%;vertical-align:top;">

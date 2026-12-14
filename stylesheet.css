@@ -243,6 +243,27 @@ ul {
 }
 
 @media (max-width: 560px) {
+  .paper-list tr,
+  .paper-list td {
+    display: block;
+    width: auto !important;
+  }
+
+  .paper-list td:first-child {
+    padding-bottom: 0 !important;
+  }
+
+  .paper-list td:last-child {
+    padding-top: 12px !important;
+  }
+
+  .paper-list .one,
+  .paper-list img,
+  .paper-list video {
+    width: 100%;
+    height: auto !important;
+  }
+
   .talk-title-row {
     display: block;
   }
