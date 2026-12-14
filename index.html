@@ -485,10 +485,10 @@ Orbia benchmarks whether generated videos form a consistent 3D world, using six 
 </td>
 </tr>
 
-<tr>
+<tr id="worldcast">
 <td style="padding:20px;width:30%;vertical-align:top;">
-<div class="one">
-<img src='images/WorldCast.jpg' width="190" style="height:160px;object-fit:contain;background:#141414;border-radius:4px;" alt="WorldCast project cover">
+<div class="one" style="display:grid;align-items:center;">
+<img src='images/WorldCast.jpg' width="190" style="border-radius:4px;" alt="WorldCast project cover">
 </div>
 </td>
 <td style="padding:20px;width:70%;vertical-align:top">
@@ -617,7 +617,7 @@ style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-
 <tbody>
 <tr>
 <td style="padding:20px;width:100%;vertical-align:top">
-<heading>Blog</heading>
+<heading id="blog">Blog</heading>
 </td>
 </tr>
 </tbody>
@@ -628,19 +628,49 @@ style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-
 <tbody>
 <tr>
 <td style="padding:20px;width:100%;vertical-align:top">
-<a href="https://solarx-team.github.io/H3-Streaming-VAE-Decoder/">
-<papertitle>H3 Streaming VAE Decoder: Training-Free Streaming without Future Latents</papertitle>
+<a href="https://solarx-team.github.io/SolarWM-H3-Memory/">
+<papertitle>SolarWM-H3 Memory</papertitle>
 </a>
 <br>
-Bohong Chen, Yajing Chen, Yihua Du, <strong>Junchao Huang</strong>, Guian Fang, Shengju Qian
+<em>SolarX-Team</em>, November 5, 2026
 <br>
-<em>SolarX-Team Blog</em>, October 2026
+<a href="https://solarx-team.github.io/SolarWM-H3-Memory/">blog post</a> /
+<a href="https://huggingface.co/junchaoh-cs/SolarWM-H3-33B/tree/main/SolarWM-h3-33B-memory-stage1-158f">weights</a> /
+<a href="https://github.com/Junchao-cs/SolarWM/blob/main/docs/solar_wm/backends/minimax-h3.md#enable-memory">usage</a>
+<p>
+SolarWM-H3 Memory helps preserve the layout and fine details of a scene when the camera returns to it later in a long video.
+</p>
+</td>
+</tr>
+
+<tr>
+<td style="padding:20px;width:100%;vertical-align:top">
+<a href="https://solarx-team.github.io/SolarWM-H3-Realtime/">
+<papertitle>SolarWM-H3 Realtime</papertitle>
+</a>
+<br>
+<em>SolarX-Team</em>, October 22, 2026
+<br>
+<a href="https://solarx-team.github.io/SolarWM-H3-Realtime/">blog post</a> /
+<a href="https://github.com/Junchao-cs/SolarWM/tree/main/deploy/solar_wm">code</a>
+<p>
+SolarWM-H3 generates video from an image and a prompt with low latency and real-time camera control.
+</p>
+</td>
+</tr>
+
+<tr>
+<td style="padding:20px;width:100%;vertical-align:top">
+<a href="https://solarx-team.github.io/H3-Streaming-VAE-Decoder/">
+<papertitle>H3 Streaming VAE Decoder</papertitle>
+</a>
+<br>
+<em>SolarX-Team</em>, October 16, 2026
 <br>
 <a href="https://solarx-team.github.io/H3-Streaming-VAE-Decoder/">blog post</a> /
-<a href="https://github.com/SolarX-Team/H3-Streaming-VAE-Decoder">code</a>
-<p></p>
+<a href="https://github.com/Junchao-cs/SolarWM/tree/main/deploy/solar_wm">code</a>
 <p>
-A training-free approach to decoding H3 video VAE latents as they arrive, without waiting for future latents.
+This training-free method reduces latency by decoding frames as latents arrive. It supports both the official MiniMax-H3 VAE and NVIDIA’s distilled StreamRender-H3 decoder.
 </p>
 </td>
 </tr>
